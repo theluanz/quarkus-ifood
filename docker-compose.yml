@@ -1,0 +1,11 @@
+services:
+  postgres_cadastro_ifood:
+    container_name: postgres_cadastro_ifood
+    restart: always
+    image: postgres:17
+    environment:
+      POSTGRES_USER: cadastro
+      POSTGRES_PASSWORD: cadastro
+      POSTGRES_DB: cadastro
+    ports:
+      - "5432:5432"
